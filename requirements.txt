@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+aiosqlite
+redis
+pdfminer.six
+httpx
+prometheus-client
+pydantic
+pydantic-settings
+python-multipart
+pytest
